@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -100,6 +99,43 @@ export default function LoginPage() {
             Login to Admin Panel
           </button>
         </form>
+
+        {/* Demo credentials */}
+        <div className="mt-6 rounded-xl border border-dashed border-indigo-500/40 bg-indigo-500/5 p-4">
+          <div className="mb-3 flex items-center justify-between">
+            <span className="text-xs font-semibold uppercase tracking-wider text-indigo-300">
+              Demo Admin Account
+            </span>
+
+            <button
+              type="button"
+              onClick={() => {
+                setUsername("saleemishfaq");
+                setPassword("12345");
+                setError("");
+              }}
+              className="rounded-lg bg-indigo-600/20 px-3 py-1 text-xs font-medium text-indigo-200 transition hover:bg-indigo-600 hover:text-white"
+            >
+              Auto-fill
+            </button>
+          </div>
+
+          <div className="space-y-2 text-sm">
+            <div className="flex items-center justify-between rounded-lg bg-slate-800/70 px-3 py-2">
+              <span className="text-slate-400">Username</span>
+              <code className="font-mono font-semibold text-white">
+                saleemishfaq
+              </code>
+            </div>
+
+            <div className="flex items-center justify-between rounded-lg bg-slate-800/70 px-3 py-2">
+              <span className="text-slate-400">Password</span>
+              <code className="font-mono font-semibold text-white">
+                12345
+              </code>
+            </div>
+          </div>
+        </div>
 
         <p className="mt-6 text-center text-sm text-slate-500">
           TaskFlow Admin Dashboard
